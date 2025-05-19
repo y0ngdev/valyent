@@ -4,8 +4,6 @@ build
 tmp
 
 # Secrets
-.env
-.env.local
 .env.production.local
 .env.development.local
 
@@ -19,7 +17,7 @@ yarn-error.log
 # Editors specific
 .fleet
 .idea
-.vscode
 
 # Platform specific
 .DS_Store
+config.bat
